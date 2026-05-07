@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ledgr
+    username: ledgr
+    password: ledgr
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    show-sql: true
+
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.xml
+
+logging:
+  level:
+    org.springframework.boot.context.config: DEBUG
+
+server:
+  port: 8081

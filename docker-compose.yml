@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: ledgr-postgres
+    environment:
+      POSTGRES_DB: ledgr
+      POSTGRES_USER: ledgr
+      POSTGRES_PASSWORD: ledgr
+    ports:
+      - "5432:5432"
+    volumes:
+      - ledgr_pgdata:/var/lib/postgresql/data
+
+volumes:
+  ledgr_pgdata:
