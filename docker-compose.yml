@@ -7,7 +7,7 @@ services:
       POSTGRES_USER: ledgr
       POSTGRES_PASSWORD: ledgr
     ports:
-      - "5432:5432"
+      - "5433:5432"
     volumes:
       - ledgr_pgdata:/var/lib/postgresql/data
 
