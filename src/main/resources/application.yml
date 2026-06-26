@@ -18,3 +18,7 @@ logging:
 
 server:
   port: 8081
+
+  jwt:
+    secret: "this-is-a-long-secret-key-for-ledgr-development-only-please-change-later"
+    expiration-ms: 86400000
